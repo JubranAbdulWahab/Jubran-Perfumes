@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>جبران | علامة عطور فاخرة</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <link rel="icon" type="image/png" href="assets/images/white.png" />
+
+
+
+    <link  rel="stylesheet" type="text/css" href="engine1/style.css" />
+ <link rel="stylesheet" href="custom.css"/>
+
+    
+
+    <script type="text/javascript" src="engine1/jquery.js"></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark-green fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="assets/images/logo white.png" alt="شعار جبران للعطور" height="55" />
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="تبديل التنقل">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">المنتجات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">من نحن</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">اتصل بنا</a>
+                    </li>
+                </ul>
+
+                <div class="navbar-nav">
+                    <a class="nav-link position-relati
+                    ve" href="cart.html">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge bg-danger rounded-pill position-absolute top-0 start-100 translate-middle">0</span>
+                    </a>
+                    <a class="btn btn-outline-light btn-sm ms-2" href="login.html">
+                        <i class="fas fa-user"></i> تسجيل الدخول
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <h1 class="display-4 fw-bold mb-4 text-dark">جبران .. عبق التاريخ وأصالة الحاضر</h1>
+                        <p class="lead mb-4 text-muted">عطور فاخرة مستوحاة من تراث الشرق العريق وحداثة الغرب</p>
+                        <a href="products.html" class="btn btn-primary btn-lg">
+                            <i class="fas fa-eye"></i> اكتشف منتجاتنا
+                        </a>
+                    </div>
+                </div>
+                <!-- <div class="col-lg-6 text-center">
+                    <img src="images/عطر جبران الاخضر المنعش.png" alt="زجاجة عطر فاخرة من علامة جبران"
+                        class="img-fluid rounded shadow-lg" style="max-height: 1000px; width: auto;" />
+                </div> -->
+
+                
+
+
+
+
+  <!-- <div class="ws_thumbs">
+    <div>
+      <a href="#" title="S-Class">
+        <img src="data1/images/__.png" alt="S-Class Thumbnail" />
+      </a>
+      <a href="#" title="G-Class">
+        <img src="data1/images/___.jpg" alt="G-Class Thumbnail" />
+      </a>
+      <a href="#" title="AMG">
+        <img src="data1/images/___0.png" alt="AMG Thumbnail" />
+      </a>
+      <a href="#" title="C-Class">
+        <img src="data1/images/____0.png" alt="C-Class Thumbnail" />
+      </a>
+    </div>
+  </div> 
+  <div class="ws_shadow"></div> -->
+ </div>
+
+
+<!-- ملفات الجافا سكربت -->
+<script type="text/javascript" src="engine1/wowslider.js"></script>
+    <script type="text/javascript" src="engine1/script.js"></script>
+</div>	
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">منتجاتنا المميزة</h2>
+                <p class="lead text-muted">اختر من بين أفضل عطورنا الفاخرة</p>
+            </div>
+
+            <div class="row">
+                <!-- Product 1 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://placeholder-image-service.onrender.com/image/300x300?prompt=Classic Arabic perfume bottle with amber color and gold cap in elegant packaging&id=df97c257-9699-448d-9fd3-f8b63bca2095&customer_id=cus_SgJ6rbLdygQaxi"
+                            alt="عطر جبران الكلاسيكي" class="card-img-top" />
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">جبران الكلاسيكي</h5>
+                            <p class="card-text flex-grow-1">عطر شرقي خشبي يجمع بين دفئ العود وعنفوان الزهرة البرتقالية</p>
+                            <div class="mt-auto">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="h5 text-primary mb-0">$120</span>
+                                    <button class="btn btn-primary btn-sm">
+                                        <i class="fas fa-shopping-cart"></i> طلب الآن
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://placeholder-image-service.onrender.com/image/300x300?prompt=Royal blue perfume bottle with silver details and luxury packaging for premium fragrance&id=df97c257-9699-448d-9fd3-f8b63bca2095&customer_id=cus_SgJ6rbLdygQaxi"
+                            alt="عطر جبران رويال" class="card-img-top" />
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">جبران رويال</h5>
+                            <p class="card-text flex-grow-1">مزيج فاخر من الورد البلجيكي والمسك الأبيض مع خشب الصندل</p>
+                            <div class="mt-auto">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="h5 text-primary mb-0">$150</span>
+                                    <button class="btn btn-primary btn-sm">
+                                        <i class="fas fa-shopping-cart"></i> طلب الآن
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://placeholder-image-service.onrender.com/image/300x300?prompt=Black luxury perfume bottle with gold accents and velvet box for premium fragrance collection&id=df97c257-9699-448d-9fd3-f8b63bca2095&customer_id=cus_SgJ6rbLdygQaxi"
+                            alt="عطر جبران بلاك" class="card-img-top" />
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">جبران بلاك</h5>
+                            <p class="card-text flex-grow-1">عطر غامق وجذاب يجمع بين خشب الأرز والفلفل الأسود</p>
+                            <div class="mt-auto">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="h5 text-primary mb-0">$200</span>
+                                    <button class="btn btn-primary btn-sm">
+                                        <i class="fas fa-shopping-cart"></i> طلب الآن
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4">
+                <a href="products.html" class="btn btn-outline-primary btn-lg">عرض جميع المنتجات</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-green text-light py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">جبران للعطور</h5>
+                    <p>علامة عطور فاخرة تجمع بين الأصالة والحداثة منذ عام 1985</p>
+                    <div class="social-links">
+                        <a href="#" class="text-light me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-light"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">روابط سريعة</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-light text-decoration-none">الرئيسية</a></li>
+                        <li><a href="products.html" class="text-light text-decoration-none">المنتجات</a></li>
+                        <li><a href="about.html" class="text-light text-decoration-none">من نحن</a></li>
+                        <li><a href="contact.html" class="text-light text-decoration-none">اتصل بنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">معلومات الاتصال</h5>
+                    <p><i class="fas fa-map-marker-alt me-2"></i> صنعاء، اليمن</p>
+                    <p><i class="fas fa-phone me-2"></i> +967 737 742 991</p>
+                    <p><i class="fas fa-envelope me-2"></i> info@jubran-perfumes.com</p>
+                </div>
+            </div>
+
+            <hr class="my-4" />
+            <div class="text-center">
+                <p>&copy; 2023 جبران للعطور. جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

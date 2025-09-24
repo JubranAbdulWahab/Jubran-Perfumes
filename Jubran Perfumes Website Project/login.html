@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - جبران للعطور</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-light">
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark-green">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="https://placeholder-image-service.onrender.com/image/50x50?prompt=Elegant Arabic calligraphy logo for Jubran perfumes with golden color and traditional design&id=df97c257-9699-448d-9fd3-f8b63bca2095&customer_id=cus_SgJ6rbLdygQaxi" alt="شعار جبران للعطور" height="40">
+                <span class="ms-2 fw-bold">جبران</span>
+            </a>
+            
+            <div class="navbar-nav">
+                <a class="nav-link" href="index.html">العودة للرئيسية</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6 col-md-8">
+                    <div class="card shadow">
+                        <div class="card-body p-5">
+                            <div class="text-center mb-4">
+                                <img src="https://placeholder-image-service.onrender.com/image/80x80?prompt=Elegant Arabic calligraphy logo for Jubran perfumes with golden color and traditional design&id=df97c257-9699-448d-9fd3-f8b63bca2095&customer_id=cus_SgJ6rbLdygQaxi" alt="شعار جبران للعطور" height="60" class="mb-3">
+                                <h2 class="fw-bold">مرحباً بك في جبران</h2>
+                                <p class="text-muted">سجل دخولك للوصول إلى حسابك</p>
+                            </div>
+
+                            <!-- Login Tabs -->
+                            <ul class="nav nav-tabs mb-4" id="loginTabs" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active" id="signin-tab" data-bs-toggle="tab" data-bs-target="#signin" type="button" role="tab">
+                                        تسجيل الدخول
+                                    </button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" id="signup-tab" data-bs-toggle="tab" data-bs-target="#signup" type="button" role="tab">
+                                        إنشاء حساب جديد
+                                    </button>
+                                </li>
+                            </ul>
+
+                            <div class="tab-content" id="loginTabsContent">
+                                <!-- Sign In Tab -->
+                                <div class="tab-pane fade show active" id="signin" role="tabpanel">
+                                    <form id="signinForm">
+                                        <div class="mb-3">
+                                            <label for="loginEmail" class="form-label">البريد الإلكتروني</label>
+                                            <div class="input-group">
+                                                <span class="input-group-text"><i class="fas fa-envelope"></i></span>
+                                                <input type="email" class="form-control" id="loginEmail" required>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="mb-3">
+                                            <label for="loginPassword" class="form-label">كلمة المرور</label>
+                                            <div class="input-group">
+                                                <span class="input-group-text"><i class="fas fa-lock"></i></span>
+                                                <input type="password" class="form-control" id="loginPassword" required>
+                                                <button class="btn btn-outline-secondary" type="button" onclick="togglePassword('loginPassword')">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="mb-3 form-check">
+                                            <input type="checkbox" class="form-check-input" id="rememberMe">
+                                            <label class="form-check-label" for="rememberMe">تذكرني</label>
+                                        </div>
+                                        
+                                        <button type="submit" class="btn btn-primary w-100 mb-3">
+                                            <i class="fas fa-sign-in-alt me-2"></i>تسجيل الدخول
+                                        </button>
+                                        
+                                        <div class="text-center">
+                                            <a href="#" class="text-decoration-none">نسيت كلمة المرور؟</a>
+                                        </div>
+                                    </form>
+                                </div>
+
+                                <!-- Sign Up Tab -->
+                                <div class="tab-pane fade" id="signup" role="tabpanel">
+                                    <form id="signupForm">
+                                        <div class="row mb-3">
+                                            <div class="col-md-6">
+                                                <label for="firstName" class="form-label">الاسم الأول</label>
+                                                <input type="text" class="form-control" id="firstName" required>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <label for="lastName" class="form-label">اسم العائلة</label>
+                                                <input type="text" class="form-control" id="lastName" required>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="mb-3">
+                                            <label for="signupEmail" class="form-label">البريد الإلكتروني</label>
+                                            <div class="input-group">
+                                                <span class="input-group-text"><i class="fas fa-envelope"></i></span>
+                                                <input type="email" class="form-control" id="signupEmail" required>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="mb-3">
+                                            <label for="phoneNumber" class="form-label">رقم الهاتف</label>
+                                            <div class="input-group">
+                                                <span class="input-group-text"><i class="fas fa-phone"></i></span>
+                                                <input type="tel" class="form-control" id="phoneNumber">
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="mb-3">
+                                            <label for="signupPassword" class="form-label">كلمة المرور</label>
+                                            <div class="input-group">
+                                                <span class="input-group-text"><i class="fas fa-lock"></i></span>
+                                                <input type="password" class="form-control" id="signupPassword" required>
+                                                <button class="btn btn-outline-secondary" type="button" onclick="togglePassword('signupPassword')">
+                                                    <i class="fas fa-eye"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="mb-3">
+                                            <label for="confirmPassword" class="form-label">تأكيد كلمة المرور</label>
+                                            <div class="input-group">
+                                                <span class="input-group-text"><i class="fas fa-lock"></i></span>
+                                                <input type="password" class="form-control" id="confirmPassword" required>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="mb-3 form-check">
+                                            <input type="checkbox" class="form-check-input" id="acceptTerms" required>
+                                            <label class="form-check-label" for="acceptTerms">
+                                                أوافق على <a href="#" class="text-decoration-none">الشروط والأحكام</a>
+                                            </label>
+                                        </div>
+                                        
+                                        <button type="submit" class="btn btn-primary w-100">
+                                            <i class="fas fa-user-plus me-2"></i>إنشاء حساب جديد
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+
+                            <!-- Social Login -->
+                            <hr class="my-4">
+                            <div class="text-center">
+                                <p class="text-muted mb-3">أو سجل الدخول باستخدام</p>
+                                <div class="d-grid gap-2">
+                                    <button class="btn btn-outline-danger">
+                                        <i class="fab fa-google me-2"></i>Google
+                                    </button>
+                                    <button class="btn btn-outline-primary">
+                                        <i class="fab fa-facebook-f me-2"></i>Facebook
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
